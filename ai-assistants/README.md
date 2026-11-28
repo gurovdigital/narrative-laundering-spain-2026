@@ -63,4 +63,6 @@ python3 count.py
 
 Scripts: MIT OR EUPL-1.2, either licence may be chosen ([LICENSE-MIT](LICENSE-MIT), [LICENSE](LICENSE)). Data, pictures, lists compiled by Dosimeter and documentation: CC BY 4.0, while the lists and pictured content of other publishers remain under their rights ([LICENSE-DATA.md](LICENSE-DATA.md)).
 
+The data can be cited as: Dosimeter (2026). AI assistants before the Spanish general election of 29 November 2026: open data. Zenodo. https://doi.org/10.5281/zenodo.24638295
+
 Contact: contact@dosimeteraudit.org

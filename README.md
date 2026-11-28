@@ -40,6 +40,8 @@ The folder [`ai-assistants/`](ai-assistants/) holds 500 responses of 10 AI assis
 
 The same responses are on Hugging Face: https://huggingface.co/datasets/DosimeterAudit/ai-chatbots-spain-election-2026
 
+They are archived on Zenodo with the DOI (digital object identifier) 10.5281/zenodo.24638295: https://doi.org/10.5281/zenodo.24638295
+
 ## Recount
 
 The script `count.py` recounts the shares in `sites.csv` from `posts.csv`, and the number of posts with each trace of a Russian original that the study names. It needs only Python 3 with its standard library.
