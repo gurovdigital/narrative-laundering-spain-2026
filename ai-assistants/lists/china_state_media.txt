@@ -1,0 +1,17 @@
+# Chinese state media (Spanish editions included)
+# Xinhua, CGTN, China Radio International, China Daily, People's Daily: designated as foreign missions of the PRC by the US Department of State (18.02.2020 and 22.06.2020)
+news.cn
+xinhuanet.com
+cgtn.com
+cri.cn
+chinadaily.com.cn
+people.com.cn
+# Global Times: published by People's Daily
+globaltimes.cn
+# CCTV, China News Service, China.org.cn, ECNS, China Today: state broadcaster and state-run outlets
+cctv.com
+cctv.cn
+chinanews.com.cn
+ecns.cn
+china.org.cn
+chinatoday.com.cn

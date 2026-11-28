@@ -1,0 +1,28 @@
+# Iranian state media and state-linked outlets (Spanish editions included)
+# hispantv / presstv / parstoday: services of IRIB, Iran's state broadcaster (EU sanctions on IRIB, Council Decision 2013/124/CFSP and later;
+# US seizure of presstv and other IRIB-linked domains, US Department of Justice, 22.06.2021)
+hispantv.com
+hispantv.ir
+presstv.ir
+presstv.com
+presstv.co.uk
+parstoday.ir
+parstoday.com
+irib.ir
+# irna.ir: the official state news agency
+irna.ir
+# khamenei.ir: the office of the Supreme Leader
+khamenei.ir
+# tasnimnews.com, farsnews.ir: agencies affiliated with the Islamic Revolutionary Guard Corps (US Treasury, OFAC designations)
+tasnimnews.com
+farsnews.ir
+farsnews.com
+mehrnews.com
+abna24.com
+# iuvmpress.co: IUVM, identified as an Iranian influence operation (Citizen Lab / FireEye 2018-2019, Facebook takedowns)
+iuvmpress.co
+iuvmpress.com
+# tehrantimes.com: Tehran Times, newspaper of the Islamic Ideology Dissemination Organization (IIDO), the owner of Mehr News Agency;
+# State Media Monitor classifies the IIDO "State-Controlled (SC)" and lists Tehran Times among its outlets (June 2026,
+# https://statemediamonitor.com/2024/07/islamic-ideology-dissemination-organization-iido).
+tehrantimes.com

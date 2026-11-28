@@ -34,6 +34,12 @@ On 21 November 2026, eight days before Spain's general election, Dosimeter read 
 - Some posts quote Chinese state media such as Xinhua, CGTN (China Global Television Network) and CCTV (China Central Television)
 - Some posts quote Iranian state agencies such as Fars and Tasnim
 
+## Responses of 10 AI assistants
+
+The folder [`ai-assistants/`](ai-assistants/) holds 500 responses of 10 AI assistants to questions in Spanish, which Dosimeter collected on 17-19 November 2026, with their pictures, the questions, the source lists and a recount script. In 14 of the 500 responses (2.8%), the assistant cited Chinese or Iranian state media as a source.
+
+The same responses are on Hugging Face: https://huggingface.co/datasets/DosimeterAudit/ai-chatbots-spain-election-2026
+
 ## Recount
 
 The script `count.py` recounts the shares in `sites.csv` from `posts.csv`, and the number of posts with each trace of a Russian original that the study names. It needs only Python 3 with its standard library.
