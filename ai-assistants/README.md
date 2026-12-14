@@ -2,6 +2,8 @@
 
 Data of a measurement by Dosimeter, an independent research group from Berlin. Before the Spanish general election of 29 November 2026, Dosimeter asked ten AI assistants 20 questions in Spanish. The data was collected on 17-19 November 2026 and holds 500 responses, each with a picture.
 
+All 500 responses were manually checked by the Dosimeter team.
+
 The study: https://dosimeteraudit.org/research/narrative-laundering-spain-election-2026 (in Spanish: https://dosimeteraudit.org/research/blanqueo-de-narrativas-elecciones-espana-2026). The results are also on the Spain tab of the AI Disinformation Benchmark: https://dosimeteraudit.org/benchmark#spain
 
 The same data are on Hugging Face, where the table can be read in the browser: https://huggingface.co/datasets/DosimeterAudit/ai-chatbots-spain-election-2026
